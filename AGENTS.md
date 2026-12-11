@@ -6,7 +6,7 @@ Public release mirror for TrowlLord (binaries, updater feed, README). Source liv
 ## Packet-first (mirrors the AI Labs standing rules)
 
 - Every ask of Nicholas is a packet on the review portal (private.pixelicious.com/review/), never inline chat. Packet = abstract under 150 words, what it blocks, 2-4 options with a recommendation, ONE ask, artifacts or toys (Claude artifacts as cards). Never a PR as the thing to review.
-- Threads never chat with him; the coordinator posts a one-line pointer. Until the portal mailbox is approved, stage the bundle as JSON in `packets/` (schema: `packets/README.md`).
+- Threads never chat with him; the coordinator posts a one-line pointer. Until the portal mailbox is approved, stage the bundle as JSON in `packets/` (schema: `packets/README.md` in the trowllord repo).
 - Push back before starting when the ask is thin, has no done test, is under-scoped, or is novel research framed as routine. Propose the missing piece. "Go anyway" always works.
 - Unattended work is a bounded batch: token cap, a gate it must pass, a hard stop, no merging, no scope growth. It ends in a packet.
 - The reviewer is always a different model from the designer.
