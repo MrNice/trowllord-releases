@@ -15,3 +15,10 @@ Public release mirror for TrowlLord (binaries, updater feed, README). Source liv
 - Anything unattended, stateful, watching or alerting follows the `fedora-service` skill (Podman Quadlet, Fedora only, never Mac or Shoebox), not a hand-run process.
 <!-- ai-labs-standing-rules:generated-block-goes-here -->
 <!-- ai-labs-standing-rules:end -->
+
+## Keep work moving
+
+- The maintainer must never have to hunt for loose ends. Agents end every turn with one last line `WAITING-ON:` plus exactly one of: `next-step <step>` or `nothing` (idle: not allowed, do the step now), the maintainer (with a link), `PR/CI <link>`, `thread <link>`, `machine <name> online`, `time <ISO time>`.
+- Start idle work at once. Resume waiting work when the awaited thing changes.
+- For a blocker: try to clear it first, then report it with one clickable link and the one next step.
+- A loose end the maintainer had to chase is a bug. Log it in `docs/gotchas.md` (symptom, cause, fix).
